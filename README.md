@@ -58,7 +58,7 @@ streamlit run app.py
 An automated data-cleaning and reporting system that improves data quality, reduces manual work and makes reporting more efficient.
 
 ## Author
-Shaik Salma Banu
+Syed Suhail Ahamed
 
 ## Conclusion
 This project demonstrates practical applications of Python programming, data preprocessing, automation and data visualization.
